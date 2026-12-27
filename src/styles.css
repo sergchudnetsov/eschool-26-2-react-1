@@ -1,0 +1,32 @@
+* { box-sizing: border-box; }
+body { margin: 0; color: #242d29; background: #f7f4ec; font: 16px/1.5 system-ui, sans-serif; }
+main { max-width: 1160px; margin: auto; padding: 32px clamp(16px,4vw,48px) 60px; }
+header { border-block: 4px double #314c40; padding: 28px 0 20px; }
+header span { color: #475e4e; }
+h1,h2,h3,blockquote { font-family: Georgia,serif; }
+h1 { margin: 0; font-size: clamp(40px,7vw,80px); line-height: 1.15; }
+h2 { font-size: 30px; margin: 0 0 16px; }
+h3 { margin: 0; }
+section { padding: 24px 0; border-bottom: 1px solid #b5baac; min-width: 0; }
+.greeting,.row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.greeting { justify-content: space-between; }
+.books,.pair,.cards { display: grid; gap: 18px; }
+.books { grid-template-columns: repeat(3,minmax(0,1fr)); margin-bottom: 20px; }
+.pair,.cards { grid-template-columns: repeat(2,minmax(0,1fr)); }
+.book,fieldset,.card { padding: 16px; border: 1px solid #c9cabb; background: #fffdf6; }
+.book { display: flex; flex-direction: column; border-top: 5px solid #48634f; }
+.book p,.card p { margin: 4px 0 10px; }
+.quantity { margin-top: auto; padding-top: 12px; }
+fieldset { min-width: 0; margin: 0; }
+label { display: block; margin: 8px 0; }
+select,input:not([type=checkbox]),textarea { display: block; width: 100%; margin-top: 4px; padding: 8px; border: 1px solid #aeb9a8; background: white; font: inherit; }
+button { font: inherit; padding: 6px 12px; background: #fffdf6; border: 1px solid #718373; border-radius: 4px; cursor: pointer; }
+button:hover { background: #e4ecdf; }
+button.primary { color: white; background: #355542; }
+button:disabled { opacity: .5; cursor: default; }
+.cards { gap: 8px; margin-top: 14px; }
+.sage { background: #e5ecdf; }.sand { background: #f3e7d0; }.rose { background: #f3e0d8; }
+.clock { font: 52px/1 monospace; margin: 20px 0; }
+blockquote { border-left: 3px solid #658064; padding-left: 16px; margin: 20px 0; }
+@media (max-width: 760px) { .books,.pair { grid-template-columns: 1fr; } }
+@media (max-width: 390px) { .cards { grid-template-columns: 1fr; } }
